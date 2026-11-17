@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_azul_claro"
+    android:fillViewport="true"
+    android:scrollbars="none">
+    <LinearLayout
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:text="@string/verifique_o_seu_e_mail"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/azul_primario"
+            android:layout_marginTop="176dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/textEnviadoPara"
+            android:text="@string/o_codigo_foi_enviado_para"
+            android:textSize="14sp"
+            android:textColor="@color/texto_principal"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:paddingHorizontal="32dp"
+            android:layout_height="wrap_content" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_marginTop="40dp"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+            <EditText
+                android:id="@+id/etCodigo1"
+                android:layout_width="44dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="0dp"
+                android:background="@drawable/bg_codigo"
+                android:gravity="center"
+                android:inputType="number"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul_primario"
+                android:maxLength="1"
+                android:maxLines="1"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <EditText
+                android:id="@+id/etCodigo2"
+                android:layout_width="44dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_codigo"
+                android:gravity="center"
+                android:inputType="number"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul_primario"
+                android:maxLength="1"
+                android:maxLines="1"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <EditText
+                android:id="@+id/etCodigo3"
+                android:layout_width="44dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_codigo"
+                android:gravity="center"
+                android:inputType="number"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul_primario"
+                android:maxLength="1"
+                android:maxLines="1"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <EditText
+                android:id="@+id/etCodigo4"
+                android:layout_width="44dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_codigo"
+                android:gravity="center"
+                android:inputType="number"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul_primario"
+                android:maxLength="1"
+                android:maxLines="1"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <EditText
+                android:id="@+id/etCodigo5"
+                android:layout_width="44dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_codigo"
+                android:gravity="center"
+                android:inputType="number"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul_primario"
+                android:maxLength="1"
+                android:maxLines="1"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <EditText
+                android:id="@+id/etCodigo6"
+                android:layout_width="44dp"
+                android:layout_height="56dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_codigo"
+                android:gravity="center"
+                android:inputType="number"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul_primario"
+                android:maxLength="1"
+                android:maxLines="1"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/errCodigo"
+            android:text="@string/codigo_invalido"
+            android:layout_marginTop="12dp"
+            android:textSize="12sp"
+            android:textColor="@color/vermelho_erro"
+            android:visibility="invisible"
+            android:minHeight="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+        <TextView
+            android:id="@+id/textSuporte"
+            android:layout_width="258dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textColor="@color/azul_primario"
+            android:text="@string/suporte_contato"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

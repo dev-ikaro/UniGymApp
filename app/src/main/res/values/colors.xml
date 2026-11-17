@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta unica do app. Valores tirados das telas do Figma (UniGym). -->
+<resources>
+    <!-- Marca -->
+    <color name="azul_primario">#FF044CF4</color>
+    <color name="azul_botao">#FF2B68E8</color>
+    <color name="azul_prof_fundo">#FF1A52FF</color>
+    <color name="azul_prof_barra">#FF0052CC</color>
+    <color name="azul_claro_chip">#FFDBEAFE</color>
+    <color name="lilas_botao_prof">#FF6C7BF0</color>
+    <color name="fundo_azul_claro">#FFE4F2FC</color>
+    <color name="campo_fundo">#FFEEF6FD</color>
+
+    <!-- Neutros -->
+    <color name="branco">#FFFFFFFF</color>
+    <color name="preto">#FF000000</color>
+    <color name="texto_principal">#FF1D1B20</color>
+    <color name="texto_secundario">#FF49454F</color>
+    <color name="texto_placeholder">#FF625F68</color>
+    <color name="texto_slate">#FF1E293B</color>
+    <color name="cinza_slate">#FF64748B</color>
+    <color name="borda_slate">#FFE2E8F0</color>
+    <color name="fundo_slate">#FFF8FAFC</color>
+    <color name="cinza_neutro">#FFD9D9D9</color>
+    <color name="cinza_borda">#FFB3B3B3</color>
+
+    <!-- Material 3 (cartoes lilas, barra inferior) -->
+    <color name="fundo_card">#FFF7F2FA</color>
+    <color name="borda_card">#FFCAC4D0</color>
+    <color name="contorno">#FF79747E</color>
+    <color name="fundo_barra_inferior">#FFF3EDF7</color>
+    <color name="pilula_barra_inferior">#FFE8DEF8</color>
+    <color name="fundo_avatar">#FFEADDFF</color>
+    <color name="texto_avatar">#FF4F378A</color>
+
+    <!-- Estados -->
+    <color name="vermelho_erro">#FFD71818</color>
+    <color name="verde_ok">#FF1E8E3E</color>
+    <color name="branco_translucido">#33FFFFFF</color>
+    <color name="scrim">#80000000</color>
+
+    <!-- Grafico (Relatorios) -->
+    <color name="grafico_alunos">#FF044CF4</color>
+    <color name="grafico_professores">#FF7FA7E8</color>
+    <color name="grafico_avulsos">#FFF2B8C6</color>
+</resources>

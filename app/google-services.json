@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "924086274219",
+    "project_id": "unigym-6035a",
+    "storage_bucket": "unigym-6035a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:924086274219:android:44d6c52ca6aca400444fee",
+        "android_client_info": {
+          "package_name": "com.unigym.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-AlSk9wMhfMTuLKZc2m5_nHVy-OsezhM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:background="@color/branco"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+    <include
+        layout="@layout/view_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/branco"
+        android:fillViewport="true">
+        <LinearLayout
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="12dp"
+                android:background="@drawable/bg_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/detAvatar"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_avatar"
+                    android:gravity="center"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/inter_medium"
+                    android:textColor="@color/texto_avatar" />
+                <LinearLayout
+                    android:layout_marginStart="12dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/detResumoNome"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/texto_principal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <TextView
+                        android:id="@+id/detResumoSub"
+                        android:layout_marginTop="2dp"
+                        android:textSize="12sp"
+                        android:textColor="@color/texto_secundario"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView
+                android:text="@string/nome_completo"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:id="@+id/detNome"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="2dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:text="@string/e_mail"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:id="@+id/detEmail"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="2dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:text="@string/matricula"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:id="@+id/detMatricula"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="2dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:text="@string/tipo_de_usuario"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:id="@+id/detTipo"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="2dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:text="@string/status_da_conta"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="14dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:id="@+id/detStatus"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="2dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+                android:id="@+id/btnEditarUsuario"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_botao_editar_claro"
+                android:layout_marginTop="28dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent">
+                <TextView
+                    android:text="@string/editar_usuario"
+                    android:layout_marginStart="0dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/azul_primario"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/btnDesativar"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_botao_perigo"
+                android:layout_marginTop="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent">
+                <TextView
+                    android:text="@string/desativar_usuario"
+                    android:layout_marginStart="0dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/vermelho_erro"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include
+        layout="@layout/view_bottom_nav_admin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

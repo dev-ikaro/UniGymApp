@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:layout_height="52dp"
+    android:paddingHorizontal="14dp"
+    android:background="@drawable/bg_item_admin"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    android:id="@+id/admRaiz"
+    android:clickable="true"
+    android:focusable="true"
+    android:layout_width="match_parent">
+    <ImageView
+        android:src="@drawable/ic_f_users"
+        app:tint="@color/branco"
+        android:id="@+id/admIcone"
+        android:contentDescription="@null"
+        android:layout_width="22dp"
+        android:layout_height="22dp" />
+    <TextView
+        android:id="@+id/admTexto"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_marginStart="14dp"
+        android:textSize="14sp"
+        android:fontFamily="@font/inter_medium"
+        android:textColor="@color/branco"
+        android:layout_height="wrap_content" />
+    <ImageView
+        android:src="@drawable/ic_f_chevron"
+        app:tint="@color/branco"
+        android:contentDescription="@null"
+        android:layout_width="22dp"
+        android:layout_height="22dp" />
+</LinearLayout>

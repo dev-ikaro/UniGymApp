@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_slate"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+    <include
+        layout="@layout/view_top_bar_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <LinearLayout
+        android:paddingHorizontal="16dp"
+        android:paddingTop="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/textMes"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/texto_slate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <LinearLayout
+            android:id="@+id/listaDiasSemana"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card_slate"
+            android:paddingHorizontal="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/textDiaSelecionado"
+            android:textSize="13sp"
+            android:textColor="@color/cinza_slate"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:paddingTop="6dp"
+            android:paddingBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:id="@+id/listaCompromissos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+            <TextView
+                android:id="@+id/textSemCompromissos"
+                android:text="@string/nenhuma_aula_neste_dia"
+                android:layout_width="match_parent"
+                android:gravity="center"
+                android:layout_marginTop="24dp"
+                android:textSize="14sp"
+                android:textColor="@color/cinza_slate"
+                android:visibility="gone"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </ScrollView>
+    <include
+        layout="@layout/view_bottom_nav_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

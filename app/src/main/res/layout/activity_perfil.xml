@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:background="@color/branco"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+    <include
+        layout="@layout/view_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/branco"
+        android:fillViewport="true">
+        <LinearLayout
+            android:padding="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <ImageView
+                android:src="@drawable/ic_account_circle"
+                app:tint="@color/azul_primario"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:contentDescription="@null"
+                android:layout_width="96dp"
+                android:layout_height="96dp" />
+            <EditText
+                android:id="@+id/etNome"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/texto_slate"
+                android:gravity="center"
+                android:layout_marginTop="8dp"
+                android:maxLines="1"
+                android:enabled="false"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <EditText
+                android:id="@+id/etMatricula"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:paddingHorizontal="12dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="12dp"
+                android:maxLines="1"
+                android:enabled="false"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <TextView
+                android:text="@string/matricula"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:paddingStart="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:paddingHorizontal="12dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="12dp"
+                android:maxLines="1"
+                android:enabled="false"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <TextView
+                android:text="@string/email_2"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:paddingStart="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/etTelefone"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:paddingHorizontal="12dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="12dp"
+                android:maxLines="1"
+                android:enabled="false"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <TextView
+                android:text="@string/telefone_2"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:paddingStart="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/etCadastro"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:textSize="16sp"
+                android:textColor="@color/texto_principal"
+                android:paddingHorizontal="12dp"
+                android:gravity="center_vertical"
+                android:layout_marginTop="12dp"
+                android:maxLines="1"
+                android:enabled="false"
+                android:importantForAutofill="no"
+                android:singleLine="true" />
+            <TextView
+                android:text="@string/data_de_cadastro"
+                android:textSize="12sp"
+                android:textColor="@color/texto_secundario"
+                android:paddingStart="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+                android:id="@+id/btnEditar"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_height="44dp"
+                android:paddingHorizontal="24dp"
+                android:background="@drawable/bg_botao_primario"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="28dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent">
+                <ImageView
+                    android:src="@drawable/ic_edit"
+                    app:tint="@color/branco"
+                    android:contentDescription="@null"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp" />
+                <TextView
+                    android:text="@string/editar_valores"
+                    android:layout_marginStart="8dp"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/inter_medium"
+                    android:textColor="@color/branco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/linhaEdicao"
+                android:orientation="horizontal"
+                android:layout_marginTop="28dp"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/btnCancelar"
+                    android:text="@string/cancelar"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="44dp"
+                    android:gravity="center"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/inter_medium"
+                    android:textColor="@color/azul_primario"
+                    android:background="@drawable/bg_botao_branco"
+                    android:clickable="true"
+                    android:focusable="true" />
+                <TextView
+                    android:id="@+id/btnSalvar"
+                    android:text="@string/salvar"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="44dp"
+                    android:gravity="center"
+                    android:textSize="14sp"
+                    android:fontFamily="@font/inter_medium"
+                    android:textColor="@color/branco"
+                    android:background="@drawable/bg_botao_primario"
+                    android:layout_marginStart="12dp"
+                    android:clickable="true"
+                    android:focusable="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

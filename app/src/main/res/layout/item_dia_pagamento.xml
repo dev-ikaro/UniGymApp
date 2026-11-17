@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_height="36dp"
+    android:background="@drawable/bg_linha_pagamento"
+    android:layout_marginTop="8dp"
+    android:layout_width="match_parent">
+    <TextView
+        android:id="@+id/pagData"
+        android:layout_width="64dp"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:textSize="12sp"
+        android:textColor="@color/preto"
+        android:fontFamily="@font/inter" />
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="@color/preto" />
+    <TextView
+        android:id="@+id/pagTitulo"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@color/preto" />
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="@color/preto" />
+    <FrameLayout
+        android:layout_width="48dp"
+        android:layout_height="match_parent">
+        <ImageView
+            android:src="@drawable/ic_check"
+            app:tint="@color/preto"
+            android:id="@+id/pagIcone"
+            android:layout_gravity="center"
+            android:layout_width="20dp"
+            android:layout_height="20dp" />
+    </FrameLayout>
+</LinearLayout>

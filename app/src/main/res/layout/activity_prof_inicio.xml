@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:background="@color/branco"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+    <include
+        layout="@layout/view_top_bar_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/branco"
+        android:fillViewport="true">
+        <LinearLayout
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/textOla"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/texto_slate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:id="@+id/textDataHora"
+                android:textSize="13sp"
+                android:textColor="@color/cinza_slate"
+                android:layout_marginTop="4dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:text="@string/proxima_aula"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/texto_slate"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+                android:id="@+id/cardProximaAula"
+                android:background="@drawable/bg_card_prof_borda"
+                android:padding="16dp"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:id="@+id/textHoraAula"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/azul_primario"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content" />
+                    <TextView
+                        android:id="@+id/textEmBreve"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/inter_medium"
+                        android:textColor="@color/azul_botao"
+                        android:background="@drawable/bg_chip_azul_claro"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="4dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/textTipoAula"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/texto_slate"
+                    android:layout_marginTop="8dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/textDetalheAula"
+                    android:textSize="12sp"
+                    android:textColor="@color/cinza_slate"
+                    android:layout_marginTop="2dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView
+                android:text="@string/resumo_de_hoje"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/texto_slate"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_card_prof_borda"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/numAulas"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/azul_primario"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <TextView
+                        android:text="@string/aulas"
+                        android:textSize="12sp"
+                        android:textColor="@color/cinza_slate"
+                        android:layout_marginTop="2dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+                <Space
+                    android:layout_width="12dp"
+                    android:layout_height="1dp" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:padding="14dp"
+                    android:background="@drawable/bg_card_prof_borda"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/numAlunos"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/azul_primario"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <TextView
+                        android:text="@string/alunos"
+                        android:textSize="12sp"
+                        android:textColor="@color/cinza_slate"
+                        android:layout_marginTop="2dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/btnMeusAlunos"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_botao_primario"
+                android:layout_marginTop="20dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent">
+                <TextView
+                    android:text="@string/meus_alunos"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/branco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <ImageView
+                    android:src="@drawable/ic_arrow_forward"
+                    app:tint="@color/branco"
+                    android:layout_marginStart="8dp"
+                    android:contentDescription="@null"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include
+        layout="@layout/view_bottom_nav_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

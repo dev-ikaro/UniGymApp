@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_slate"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+    <include
+        layout="@layout/view_top_bar_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/fundo_slate"
+        android:fillViewport="true">
+        <LinearLayout
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:background="@drawable/bg_card_slate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/agTipo"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/texto_slate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <TextView
+                        android:id="@+id/agHora"
+                        android:textSize="13sp"
+                        android:textColor="@color/cinza_slate"
+                        android:layout_marginTop="2dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+                <TextView
+                    android:id="@+id/agStatus"
+                    android:text="@string/aguardando"
+                    android:textSize="11sp"
+                    android:fontFamily="@font/inter_medium"
+                    android:textColor="@color/azul_botao"
+                    android:background="@drawable/bg_chip_azul_claro"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout
+                android:padding="16dp"
+                android:background="@drawable/bg_card_slate"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/agAluno"
+                    android:textSize="14sp"
+                    android:textColor="@color/texto_slate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <TextView
+                    android:id="@+id/agLocal"
+                    android:textSize="14sp"
+                    android:textColor="@color/texto_slate"
+                    android:layout_marginTop="6dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView
+                android:text="@string/acoes_da_aula"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/texto_slate"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+                android:id="@+id/btnIniciar"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_botao_primario"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent">
+                <TextView
+                    android:text="@string/iniciar_aula"
+                    android:layout_marginStart="0dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/branco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/btnConcluir"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_botao_branco"
+                android:layout_marginTop="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent">
+                <TextView
+                    android:text="@string/concluir_aula"
+                    android:layout_marginStart="0dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/azul_primario"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView
+                android:text="@string/observacoes_do_professor"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/texto_slate"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/etObs"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:background="@drawable/bg_campo_claro"
+                android:padding="12dp"
+                android:textSize="14sp"
+                android:textColor="@color/texto_slate"
+                android:gravity="top"
+                android:layout_marginTop="8dp"
+                android:inputType="textMultiLine|textCapSentences"
+                android:importantForAutofill="no" />
+            <LinearLayout
+                android:id="@+id/btnSalvarObs"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_botao_primario"
+                android:layout_marginTop="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent">
+                <TextView
+                    android:text="@string/salvar_observacao"
+                    android:layout_marginStart="0dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/branco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include
+        layout="@layout/view_bottom_nav_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,29 @@
+<resources>
+    <style name="Theme.UniGym" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/azul_primario</item>
+        <item name="colorOnPrimary">@color/branco</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/branco</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:windowAnimationStyle">@style/AnimacaoNenhuma</item>
+    </style>
+
+    <!-- Sem animacao de transicao entre telas (troca seca) -->
+    <style name="AnimacaoNenhuma">
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+        <item name="android:taskOpenEnterAnimation">@null</item>
+        <item name="android:taskOpenExitAnimation">@null</item>
+        <item name="android:taskCloseEnterAnimation">@null</item>
+        <item name="android:taskCloseExitAnimation">@null</item>
+    </style>
+
+    <!-- Menu lateral (gaveta): fundo transparente para aparecer a tela de tras -->
+    <style name="Theme.UniGym.Gaveta">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>

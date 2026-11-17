@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottomNavProf"
+    android:background="@color/branco"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/borda_slate" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/navProfAlunos"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp">
+
+            <FrameLayout
+                android:id="@+id/pillInicio"
+                android:layout_width="56dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_pilula">
+
+                <ImageView
+                    android:id="@+id/iconProfAlunos"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Inicio"
+                    android:src="@drawable/ic_f_users"
+                    app:tint="@color/azul_primario" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/labelProfAlunos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/inter_medium"
+                android:gravity="center"
+                android:text="@string/alunos"
+                android:textColor="@color/texto_principal"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navProfAgenda"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp">
+
+            <FrameLayout
+                android:id="@+id/pillTreino"
+                android:layout_width="56dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_pilula">
+
+                <ImageView
+                    android:id="@+id/iconProfAgenda"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Treino"
+                    android:src="@drawable/ic_event"
+                    app:tint="@color/azul_primario" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/labelProfAgenda"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/inter_medium"
+                android:gravity="center"
+                android:text="@string/agenda"
+                android:textColor="@color/texto_principal"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navProfEscala"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp">
+
+            <FrameLayout
+                android:id="@+id/pillEvolucao"
+                android:layout_width="56dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_pilula">
+
+                <ImageView
+                    android:id="@+id/iconProfEscala"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Evolução"
+                    android:src="@drawable/ic_clock"
+                    app:tint="@color/azul_primario" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/labelProfEscala"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/inter_medium"
+                android:gravity="center"
+                android:text="@string/escala"
+                android:textColor="@color/texto_principal"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

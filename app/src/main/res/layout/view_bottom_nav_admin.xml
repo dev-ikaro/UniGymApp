@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottomNavAdmin"
+    android:orientation="horizontal"
+    android:background="@color/fundo_barra_inferior"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:id="@+id/navAdminInicio"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_horizontal"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <FrameLayout
+            android:id="@+id/pillAdminInicio"
+            android:layout_width="56dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_pilula">
+            <ImageView
+                android:src="@drawable/ic_home_o"
+                app:tint="@color/azul_primario"
+                android:id="@+id/iconAdminInicio"
+                android:layout_gravity="center"
+                android:contentDescription="Início"
+                android:layout_width="24dp"
+                android:layout_height="24dp" />
+        </FrameLayout>
+        <TextView
+            android:id="@+id/labelAdminInicio"
+            android:text="@string/inicio_2"
+            android:layout_marginTop="4dp"
+            android:textSize="12sp"
+            android:fontFamily="@font/inter_medium"
+            android:textColor="@color/texto_principal"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/navAdminMais"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center_horizontal"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <FrameLayout
+            android:id="@+id/pillAdminMais"
+            android:layout_width="56dp"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_pilula">
+            <ImageView
+                android:src="@drawable/ic_more_horiz"
+                app:tint="@color/azul_primario"
+                android:id="@+id/iconAdminMais"
+                android:layout_gravity="center"
+                android:contentDescription="Mais"
+                android:layout_width="24dp"
+                android:layout_height="24dp" />
+        </FrameLayout>
+        <TextView
+            android:id="@+id/labelAdminMais"
+            android:text="@string/mais"
+            android:layout_marginTop="4dp"
+            android:textSize="12sp"
+            android:fontFamily="@font/inter_medium"
+            android:textColor="@color/texto_principal"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

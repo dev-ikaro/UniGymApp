@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_slate"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+    <include
+        layout="@layout/view_top_bar_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/fundo_slate"
+        android:fillViewport="true">
+        <LinearLayout
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:text="@string/nome_do_exercicio"
+                android:textSize="12sp"
+                android:textColor="@color/cinza_slate"
+                android:layout_marginTop="14dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/etNome"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_campo_claro"
+                android:paddingHorizontal="12dp"
+                android:textSize="14sp"
+                android:textColor="@color/texto_slate"
+                android:inputType="text"
+                android:layout_marginTop="4dp"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:importantForAutofill="no" />
+            <TextView
+                android:text="@string/aparelho_equipamento_da_acad"
+                android:textSize="12sp"
+                android:textColor="@color/cinza_slate"
+                android:layout_marginTop="14dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/etAparelho"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_campo_claro"
+                android:paddingHorizontal="12dp"
+                android:textSize="14sp"
+                android:textColor="@color/texto_slate"
+                android:inputType="text"
+                android:layout_marginTop="4dp"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:importantForAutofill="no" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:text="@string/series"
+                        android:textSize="12sp"
+                        android:textColor="@color/cinza_slate"
+                        android:layout_marginTop="14dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <EditText
+                        android:id="@+id/etSeries"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_campo_claro"
+                        android:paddingHorizontal="12dp"
+                        android:textSize="14sp"
+                        android:textColor="@color/texto_slate"
+                        android:inputType="number"
+                        android:layout_marginTop="4dp"
+                        android:maxLines="1"
+                        android:text="4"
+                        android:singleLine="true"
+                        android:importantForAutofill="no" />
+                </LinearLayout>
+                <Space
+                    android:layout_width="12dp"
+                    android:layout_height="1dp" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:text="@string/repeticoes"
+                        android:textSize="12sp"
+                        android:textColor="@color/cinza_slate"
+                        android:layout_marginTop="14dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <EditText
+                        android:id="@+id/etReps"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_campo_claro"
+                        android:paddingHorizontal="12dp"
+                        android:textSize="14sp"
+                        android:textColor="@color/texto_slate"
+                        android:inputType="number"
+                        android:layout_marginTop="4dp"
+                        android:maxLines="1"
+                        android:text="12"
+                        android:singleLine="true"
+                        android:importantForAutofill="no" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:text="@string/carga_kg"
+                        android:textSize="12sp"
+                        android:textColor="@color/cinza_slate"
+                        android:layout_marginTop="14dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <EditText
+                        android:id="@+id/etCarga"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_campo_claro"
+                        android:paddingHorizontal="12dp"
+                        android:textSize="14sp"
+                        android:textColor="@color/texto_slate"
+                        android:inputType="numberDecimal"
+                        android:layout_marginTop="4dp"
+                        android:maxLines="1"
+                        android:text="50"
+                        android:singleLine="true"
+                        android:importantForAutofill="no" />
+                </LinearLayout>
+                <Space
+                    android:layout_width="12dp"
+                    android:layout_height="1dp" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:text="@string/descanso_seg"
+                        android:textSize="12sp"
+                        android:textColor="@color/cinza_slate"
+                        android:layout_marginTop="14dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <EditText
+                        android:id="@+id/etDescanso"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_campo_claro"
+                        android:paddingHorizontal="12dp"
+                        android:textSize="14sp"
+                        android:textColor="@color/texto_slate"
+                        android:inputType="number"
+                        android:layout_marginTop="4dp"
+                        android:maxLines="1"
+                        android:text="60"
+                        android:singleLine="true"
+                        android:importantForAutofill="no" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView
+                android:id="@+id/errNovoEx"
+                android:text="@string/preencha_o_nome_do_exercicio"
+                android:textSize="12sp"
+                android:textColor="@color/vermelho_erro"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+                android:id="@+id/btnSalvar"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_botao_primario"
+                android:layout_marginTop="24dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent">
+                <TextView
+                    android:text="@string/salvar_no_treino"
+                    android:layout_marginStart="0dp"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/branco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include
+        layout="@layout/view_bottom_nav_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

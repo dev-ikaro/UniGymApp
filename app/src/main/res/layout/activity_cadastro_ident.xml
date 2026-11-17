@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_azul_claro"
+    android:fillViewport="true"
+    android:scrollbars="none">
+    <LinearLayout
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/caixaTitulo"
+            android:text="@string/informe_sua_matricula"
+            android:layout_width="305dp"
+            android:layout_height="145dp"
+            android:layout_marginTop="176dp"
+            android:background="@drawable/bg_caixa_titulo"
+            android:gravity="center"
+            android:textColor="@color/branco"
+            android:textSize="20sp"
+            android:fontFamily="@font/inter_medium"
+            android:paddingHorizontal="16dp"
+            android:textAlignment="center" />
+        <EditText
+            android:id="@+id/etValor"
+            android:layout_width="209dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="152dp"
+            android:background="@drawable/bg_campo"
+            android:paddingHorizontal="16dp"
+            android:hint="@string/matricula_2"
+            android:textSize="14sp"
+            android:textColor="@color/texto_principal"
+            android:textColorHint="@color/texto_placeholder"
+            android:inputType="number"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:imeOptions="actionNext"
+            android:singleLine="true"
+            android:importantForAutofill="no" />
+        <TextView
+            android:id="@+id/errValor"
+            android:text="@string/matricula_invalida"
+            android:layout_marginTop="3dp"
+            android:textSize="12sp"
+            android:textColor="@color/vermelho_erro"
+            android:visibility="invisible"
+            android:minHeight="16dp"
+            android:layout_width="209dp"
+            android:layout_height="wrap_content" />
+        <EditText
+            android:id="@+id/etConfirma"
+            android:layout_width="209dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/bg_campo"
+            android:paddingHorizontal="16dp"
+            android:hint="@string/confirme_a_matricula"
+            android:textSize="14sp"
+            android:textColor="@color/texto_principal"
+            android:textColorHint="@color/texto_placeholder"
+            android:inputType="number"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:imeOptions="actionNext"
+            android:singleLine="true"
+            android:importantForAutofill="no" />
+        <TextView
+            android:id="@+id/errConfirma"
+            android:text="@string/as_matriculas_nao_correspond"
+            android:layout_marginTop="5dp"
+            android:textSize="12sp"
+            android:textColor="@color/vermelho_erro"
+            android:visibility="invisible"
+            android:minHeight="16dp"
+            android:layout_width="209dp"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/btnProximo"
+            android:text="@string/proximo"
+            android:layout_width="136dp"
+            android:layout_height="43dp"
+            android:layout_marginTop="63dp"
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="@color/branco"
+            android:background="@drawable/bg_botao_primario"
+            android:clickable="true"
+            android:focusable="true" />
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+        <TextView
+            android:id="@+id/textSuporte"
+            android:layout_width="258dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textColor="@color/azul_primario"
+            android:text="@string/suporte_contato"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

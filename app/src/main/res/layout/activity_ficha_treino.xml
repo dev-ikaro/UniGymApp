@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent"
+    android:background="@color/fundo_slate"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+    <include
+        layout="@layout/view_top_bar_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <LinearLayout
+        android:paddingHorizontal="16dp"
+        android:paddingTop="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/textAluno"
+            android:textSize="14sp"
+            android:fontFamily="@font/inter_medium"
+            android:textColor="@color/texto_slate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/abaA"
+                android:text="@string/treino_a"
+                android:gravity="center"
+                android:layout_height="36dp"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:background="@drawable/bg_chip_filtro"
+                android:textColor="@color/texto_slate"
+                android:clickable="true"
+                android:focusable="true" />
+            <TextView
+                android:id="@+id/abaB"
+                android:text="@string/treino_b"
+                android:gravity="center"
+                android:layout_height="36dp"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:background="@drawable/bg_chip_filtro"
+                android:textColor="@color/texto_slate"
+                android:layout_marginStart="8dp"
+                android:clickable="true"
+                android:focusable="true" />
+            <TextView
+                android:id="@+id/abaC"
+                android:text="@string/treino_c"
+                android:gravity="center"
+                android:layout_height="36dp"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:background="@drawable/bg_chip_filtro"
+                android:textColor="@color/texto_slate"
+                android:layout_marginStart="8dp"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/textTituloTreino"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/texto_slate"
+            android:layout_marginTop="14dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:paddingTop="6dp"
+            android:paddingBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:id="@+id/listaExercicios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+            <LinearLayout
+                android:id="@+id/btnNovoExercicio"
+                android:gravity="center"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_botao_primario"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_width="match_parent"
+                android:orientation="vertical">
+                <TextView
+                    android:text="@string/adicionar_novo_exercicio"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/branco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <include
+        layout="@layout/view_bottom_nav_prof"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>
