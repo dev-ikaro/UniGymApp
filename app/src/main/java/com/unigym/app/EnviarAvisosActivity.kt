@@ -6,6 +6,9 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.EditText
 import android.widget.TextView
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 /** Figma: "Admin - Enviar Avisos". Os avisos enviados aparecem na Central de Avisos do aluno. */
 class EnviarAvisosActivity : BaseActivity() {
@@ -40,6 +43,15 @@ class EnviarAvisosActivity : BaseActivity() {
             v.findViewById<TextView>(R.id.itemSub).apply {
                 text = a.mensagem; maxLines = 1; ellipsize = TextUtils.TruncateAt.END
             }
+
+            val tvData = v.findViewById<TextView>(R.id.itemValor)
+            val timestamp = if (a.criadoEm > 0) a.criadoEm else System.currentTimeMillis()
+            val sdf = SimpleDateFormat("dd/MM/yyyy", Locale.getDefault())
+            tvData.text = sdf.format(Date(timestamp))
+            tvData.textSize = 12f
+            tvData.setTextColor(v.context.getColor(R.color.texto_secundario))
+            tvData.visibility = View.VISIBLE
+
             v.setOnLongClickListener {
                 AvisoRepo.avisos.remove(a); Nuvem.removerAviso(a); atualizar(); toast("Aviso removido"); true
             }
