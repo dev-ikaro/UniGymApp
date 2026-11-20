@@ -1,0 +1,101 @@
+rules_version = '2';
+
+// UniGym — regras do Cloud Firestore.
+// Decisão 16: cada usuário só acessa os próprios dados.
+//   - Aluno: o próprio perfil, avaliações, matrículas e treinos.
+//   - Instrutor: os alunos vinculados a ele (coleção "vinculos") e os treinos que criou.
+//   - Admin: tudo.
+//   - Catálogos (modalidades, aparelhos, avisos...): qualquer usuário logado lê; só o admin escreve.
+// Publicar em: Firebase console > Firestore Database > Regras > Publicar.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function logado() { return request.auth != null; }
+    function eu(uid) { return logado() && request.auth.uid == uid; }
+    function papel() {
+      return get(/databases/$(database)/documents/usuarios/$(request.auth.uid)).data.papel;
+    }
+    function admin() { return logado() && papel() == 'ADMIN'; }
+    function instrutor() { return logado() && papel() == 'INSTRUTOR'; }
+    function vinculado(alunoId) {
+      return exists(/databases/$(database)/documents/vinculos/$(request.auth.uid + '_' + alunoId));
+    }
+    function mudou(campos) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasAny(campos);
+    }
+
+    match /usuarios/{uid} {
+      allow read: if eu(uid) || admin() || (instrutor() && vinculado(uid));
+      // cadastro pelo app: só cria a própria conta, e sempre como ALUNO
+      allow create: if (eu(uid) && request.resource.data.papel == 'ALUNO') || admin();
+      // o próprio usuário não muda papel, ativo nem matrícula
+      allow update: if admin() || (eu(uid) && !mudou(['papel', 'ativo', 'matricula']));
+      allow delete: if admin();
+
+      match /avaliacoes/{avaliacaoId} {
+        allow read, write: if eu(uid) || admin() || (instrutor() && vinculado(uid));
+      }
+    }
+
+    match /vinculos/{id} {
+      allow read: if admin() || eu(resource.data.instrutorId) || eu(resource.data.alunoId);
+      allow write: if admin();
+    }
+
+    match /matriculas/{id} {
+      allow read: if admin() || eu(resource.data.alunoId);
+      allow create: if admin() || eu(request.resource.data.alunoId);
+      allow update: if admin() || (eu(resource.data.alunoId) && eu(request.resource.data.alunoId));
+      allow delete: if admin() || eu(resource.data.alunoId);
+    }
+
+    match /treinos/{treinoId} {
+      allow read: if admin() || eu(resource.data.alunoId) || eu(resource.data.instrutorId);
+      allow create: if instrutor() && eu(request.resource.data.instrutorId)
+                    && vinculado(request.resource.data.alunoId);
+      allow update, delete: if admin() || (instrutor() && eu(resource.data.instrutorId));
+
+      match /exercicios/{exId} {
+        function treino() {
+          return get(/databases/$(database)/documents/treinos/$(treinoId)).data;
+        }
+        allow read: if admin() || eu(treino().alunoId) || eu(treino().instrutorId);
+        allow write: if instrutor() && eu(treino().instrutorId);
+        // o aluno só marca o exercício como concluído
+        allow update: if eu(treino().alunoId)
+                      && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['concluido']);
+      }
+    }
+
+    match /compromissos/{id} {
+      allow read: if admin() || eu(resource.data.instrutorId) || eu(resource.data.alunoId);
+      allow create: if admin() || (instrutor() && eu(request.resource.data.instrutorId));
+      allow update, delete: if admin() || eu(resource.data.instrutorId);
+    }
+
+    match /professores/{uid} {
+      allow read: if logado();
+      allow write: if admin() || (instrutor() && eu(uid));
+    }
+
+    match /escala/{id} {
+      allow read: if logado();
+      allow create: if admin() || (instrutor() && eu(request.resource.data.instrutorId));
+      allow update, delete: if admin() || eu(resource.data.instrutorId);
+    }
+
+    match /exercicios/{id} {
+      allow read: if logado();
+      allow write: if admin() || instrutor();
+    }
+
+    // catálogos e avisos: todos leem, só o admin escreve (decisão 12)
+    match /{colecao}/{id} {
+      allow read: if logado() && colecao in ['modalidades', 'aparelhos', 'avisos',
+                                             'horarios_funcionamento', 'treinos_padrao'];
+      allow write: if admin() && colecao in ['modalidades', 'aparelhos', 'avisos',
+                                             'horarios_funcionamento', 'treinos_padrao'];
+    }
+  }
+}
